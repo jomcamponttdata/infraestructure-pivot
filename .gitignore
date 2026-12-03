@@ -1,0 +1,37 @@
+# Java build output
+target/
+build/
+out/
+.gradle/
+*.class
+
+# IDE and editor files
+.idea/
+*.iml
+.vscode/
+
+# Environment files and local secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+*.pid
+
+# Local Vault data
+/vault/data/
+/vault/file/
+/vault/logs/
+/vault/*.token
+
+# Operating system files
+.DS_Store
+Thumbs.db
